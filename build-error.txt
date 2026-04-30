@@ -1,0 +1,43 @@
+
+> build
+> vite build
+
+[36mvite v5.4.21 [32mbuilding for production...[36m[39m
+transforming...
+System.Management.Automation.RemoteException
+<--- Last few GCs --->
+System.Management.Automation.RemoteException
+[26148:000001AA560B2000]      568 ms: Scavenge 30.5 (40.5) -> 27.4 (42.0) MB, pooled: 0.0 MB, 5.80 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26148:000001AA560B2000]      586 ms: Scavenge 32.5 (42.0) -> 28.4 (45.3) MB, pooled: 0.0 MB, 8.57 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+System.Management.Automation.RemoteException
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+System.Management.Automation.RemoteException
+System.Management.Automation.RemoteException
+<--- Last few GCs --->
+System.Management.Automation.RemoteException
+[26148:000001AA560B2000]      568 ms: Scavenge 30.5 (40.5) -> 27.4 (42.0) MB, pooled: 0.0 MB, 5.80 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+[26148:000001AA560B2000]      586 ms: Scavenge 32.5 (42.0) -> 28.4 (45.3) MB, pooled: 0.0 MB, 8.57 / 0.00 ms (average mu = 1.000, current mu = 1.000) allocation failure; 
+System.Management.Automation.RemoteException
+FATAL ERROR: Zone Allocation failed - process out of memory
+----- Native stack trace -----
+System.Management.Automation.RemoteException
+ 1: 00007FF6447FB106 
+ 2: 00007FF645399C67 
+ 3: 00007FF644D58303 
+ 4: 00007FF644B288EC 
+ 5: 00007FF644B28AA7 
+ 6: 00007FF644B26C55 
+ 7: 00007FF644B25FDA 
+ 8: 00007FF644B2517C 
+ 9: 00007FF644B23C37 
+10: 00007FF644C2E72B 
+11: 00007FF644C2B8D7 
+12: 00007FF6453274BF 
+13: 00007FF644C2D282 
+14: 00007FF645B96B3F 
+15: 00007FF644749D2E 
+16: 00007FF6453F08B6 
+17: 00007FF64679B363 
+18: 00007FFA6B54E8D7 
+19: 00007FFA6BC0C3FC 
